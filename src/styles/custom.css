@@ -1,0 +1,29 @@
+/* Ajustes do tema — O Padrão Certo */
+
+/* Diagramas Mermaid renderizados no navegador */
+.mermaid-diagram {
+  display: flex;
+  justify-content: center;
+  margin: 1.25rem 0 1.5rem;
+  overflow-x: auto;
+}
+
+.mermaid-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Blocos de código um pouco mais legíveis */
+.sl-markdown-content pre {
+  line-height: 1.55;
+}
+
+/* Tabelas: não quebrar cabeçalhos e mantê-las legíveis em telas pequenas */
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+}
+
+.sl-markdown-content th {
+  white-space: nowrap;
+}

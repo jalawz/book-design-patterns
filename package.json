@@ -1,0 +1,23 @@
+{
+  "name": "book-design-patterns",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "O Padrão Certo — padrões de projeto em Java 21, de Paulo Roberto Menezes",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync": "astro sync"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.35.1",
+    "astro": "^5.13.5",
+    "sharp": "^0.34.3"
+  },
+  "allowScripts": {
+    "esbuild@0.27.7": true,
+    "esbuild@0.25.12": true,
+    "sharp@0.34.5": true
+  }
+}

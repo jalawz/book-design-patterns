@@ -1,0 +1,66 @@
+---
+title: O Padrão Certo
+description: "Padrões de projeto em Java 21: quando usar, quando evitar e por quê. 21 padrões, trade-offs honestos, anti-padrões e arquitetura."
+template: splash
+hero:
+  tagline: "Padrões de projeto em Java 21: quando usar, quando evitar e por quê."
+  image:
+    file: ../../assets/cover.png
+    alt: Capa do livro O Padrão Certo
+  actions:
+    - text: Começar a ler
+      link: /book-design-patterns/capitulos/01-fundamentos/
+      icon: right-arrow
+      variant: primary
+    - text: Baixar o PDF
+      link: /book-design-patterns/downloads/o-padrao-certo.pdf
+      icon: download
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+export const BASE = import.meta.env.BASE_URL;
+
+<CardGrid stagger>
+  <Card title="Prefácio" icon="open-book" link={`${BASE}prefacio/`}>
+    Por que mais um livro sobre padrões — e por que a resposta certa é quase
+    sempre “depende”.
+  </Card>
+  <Card title="Dedicatória" icon="heart" link={`${BASE}dedicatoria/`}>
+    Às pessoas que tornaram este livro possível.
+  </Card>
+  <Card title="Baixar o PDF" icon="download" link={`${BASE}downloads/o-padrao-certo.pdf`}>
+    As 199 páginas da edição completa, para ler offline e destacar à vontade.
+  </Card>
+</CardGrid>
+
+## O que este livro oferece
+
+<CardGrid stagger>
+  <Card title="Código real em Java 21" icon="seti:java">
+    `record`, `sealed interface`, *pattern matching* e `var` — com testes em
+    JUnit 5 ao lado de cada implementação.
+  </Card>
+  <Card title="Trade-offs honestos" icon="puzzle">
+    Cada padrão traz o que você ganha, o que paga e — principalmente —
+    **quando não usar**.
+  </Card>
+  <Card title="21 padrões + arquitetura" icon="seti:config">
+    Do Strategy ao Flyweight, e da arquitetura hexagonal ao TDD, refactoring e
+    anti-padrões.
+  </Card>
+</CardGrid>
+
+<CardGrid stagger>
+  <Card title="Capítulo 1 — Fundamentos" icon="star" link={`${BASE}capitulos/01-fundamentos/`}>
+    O que é (e o que não é) um padrão, e como avaliar trade-offs antes de
+    decidir.
+  </Card>
+  <Card title="Capítulo 10 — Arquitetura" icon="star" link={`${BASE}capitulos/10-arquitetura-hexagonal-ddd/`}>
+    Hexagonal, Clean Architecture e DDD tático — padrões em escala de sistema.
+  </Card>
+  <Card title="Capítulo 12 — Conclusão" icon="star" link={`${BASE}capitulos/12-conclusao-roadmap/`}>
+    A matriz de decisão que ajuda a escolher o padrão certo — e a deixar de
+    usá-lo.
+  </Card>
+</CardGrid>
