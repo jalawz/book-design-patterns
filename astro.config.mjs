@@ -6,9 +6,9 @@ import starlight from '@astrojs/starlight';
 // Se publicar num domínio próprio, troque por ''.
 const BASE = '/book-design-patterns';
 
-// TODO: troque SEU-USUARIO pelo seu usuário do GitHub.
-const SITE = `https://SEU-USUARIO.github.io${BASE}`;
-const REPO = 'https://github.com/SEU-USUARIO/book-design-patterns';
+// Usuário do GitHub: jalawz.
+const SITE = `https://jalawz.github.io${BASE}`;
+const REPO = 'https://github.com/jalawz/book-design-patterns';
 
 export default defineConfig({
   base: BASE,
